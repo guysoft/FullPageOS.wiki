@@ -1,0 +1,36 @@
+## Table of Contents
+
+[//]: # (This is a comment that will not be included in the HTML output)
+[//]: # (If you add another FAQ please don't forget to add a link to it in the toc)
+
+  * **General**
+
+  * **Network**
+
+    * [Why does FullPageOS not load the WLAN?](#why-does-fullapgeos-not-load-the-wlan)
+    * [I can't reach my FullPageOS under fullpageos.local under Windows, why?](#i-cant-reach-my-fullpageos-under-fullpageoslocal-under-windows-why)
+
+----
+
+## General
+----
+
+## Network
+
+
+### Why does FullPageOS not load the WLAN?
+
+All you have to do is edit ``fullpageos-network.txt`` in the boot folder of the SD card from your computer or laptop.
+You can read about the full process in the [FullPageOS README](https://github.com/guysoft/FullPageOS#how-to-use-it)
+
+### I can't reach my FullPageOS under fullpageos.local under Windows, why?
+
+That ``.local`` part makes it a special address. Linux and MacOS already know how to understand it, Windows needs a little extra help.
+
+You'll have to download the [Bonjour Print Services for Windows](http://support.apple.com/kb/DL999) and install them. Then make sure your Windows Firewall allows Traffic on UDP Port 5353 and grant internet access to the ``mDNSresponder.exe`` (part of the Bonjour support you just installed).
+
+----
+
+**Note:** This will only work if you home LAN is not set up to use ``.local`` as it's own LAN specific top level domain. This should usually not be the case, but if it is and you can't get your home LAN setup differently (e.g. by switching to ``.lan``) you'll need to access your FullPageOS instance by its IP address, sorry.
+
+----
