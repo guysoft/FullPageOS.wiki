@@ -4,7 +4,7 @@ Welcome to the FullPageOS wiki!
 
 Configuring FullPageOS
 ---------------------
-
+* [Configure Chromium](https://github.com/guysoft/FullPageOS/wiki/Chromium-configuration)
 
 Assorted Guides
 ---------------
