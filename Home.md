@@ -9,7 +9,7 @@ Configuring FullPageOS
 Assorted Guides
 ---------------
 
-* To be added if anyone writes one
+* [Disable mouse cursor](https://github.com/guysoft/FullPageOS/wiki/Disable-mouse-cursor)
 
 
 Contributing
