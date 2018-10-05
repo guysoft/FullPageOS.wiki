@@ -11,3 +11,4 @@ here is a list of common flags:
 |---|---|
 |--disk-cache-dir=/dev/null --disk-cache-size=1| disable cache completly|
 |--enable-overlay-scrollbar|hide fixed scrollbars|
+|--force-device-scale-factor=2|scale content, used for HiDPI displays (4k)|
