@@ -9,6 +9,6 @@ here is a list of common flags:
 
 |flag(s)|effect|
 |---|---|
-|--disk-cache-dir=/dev/null --disk-cache-size=1| disable cache completly|
+|--disk-cache-dir=/dev/null --disk-cache-size=1| disable cache completely|
 |--enable-overlay-scrollbar|hide fixed scrollbars|
 |--force-device-scale-factor=2|scale content, used for HiDPI displays (4k)|
