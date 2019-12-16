@@ -14,14 +14,11 @@ where 0.01 is the time in seconds the cursor should be visible
 
 ## Hide mouse completely
 
-edit lightdm.conf found in `/etc/lightdm/lightdm.conf`
-and look for
-```
-#xserver-command=X
-```
-change that to
+Edit this file `/usr/share/lightdm/lightdm.conf.d/*.conf`
+by adding
 ```
 xserver-command=X -nocursor
 ```
+to the end of the file.
 
-reboot and cursor should not appear
+Reboot and cursor should not appear.
