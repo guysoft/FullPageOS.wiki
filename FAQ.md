@@ -4,6 +4,7 @@
 [//]: # (If you add another FAQ please don't forget to add a link to it in the toc)
 
   * **General**
+    * [How to rotate the screen to a vertical position?](#how-to-rotate-the-screen-to-a-vertical-position)
 
   * **Network**
 
@@ -28,6 +29,12 @@ You can read about the full process in the [FullPageOS README](https://github.co
 That ``.local`` part makes it a special address. Linux and MacOS already know how to understand it, Windows needs a little extra help.
 
 You'll have to download the [Bonjour Print Services for Windows](http://support.apple.com/kb/DL999) and install them. Then make sure your Windows Firewall allows Traffic on UDP Port 5353 and grant internet access to the ``mDNSresponder.exe`` (part of the Bonjour support you just installed).
+
+### How to rotate the screen to a vertical position?
+
+To rotate the screen, you need to edit the `/boot/config.txt` file, and add `lcd_rotate=2`
+
+
 
 ----
 
