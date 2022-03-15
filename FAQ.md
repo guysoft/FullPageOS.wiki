@@ -11,6 +11,9 @@
     * [Why does FullPageOS not load the WLAN?](#why-does-fullapgeos-not-load-the-wlan)
     * [I can't reach my FullPageOS under fullpageos.local under Windows, why?](#i-cant-reach-my-fullpageos-under-fullpageoslocal-under-windows-why)
 
+  * **UI**
+    * [Can I hide the navigation bar on the top](#Can-I-hide-the-navigation-bar-on-the-top)
+
 ----
 
 ## General
@@ -41,3 +44,9 @@ To rotate the screen, you need to edit the `/boot/config.txt` file, and add `lcd
 **Note:** This will only work if you home LAN is not set up to use ``.local`` as it's own LAN specific top level domain. This should usually not be the case, but if it is and you can't get your home LAN setup differently (e.g. by switching to ``.lan``) you'll need to access your FullPageOS instance by its IP address, sorry.
 
 ----
+
+### Can I hide the navigation bar on the top?
+
+Sure there are two ways. The UI has an option to unpin the navigation bar, which is pinned by default. Attached is a picture of the button.
+Also, if you are serving one page, you can disable FullPageDashboard, the default app entirely.
+![Screenshot_20220315_122523](https://user-images.githubusercontent.com/325670/158358366-e6479c9e-68dc-43ba-8fef-820ec0eedd42.png)
