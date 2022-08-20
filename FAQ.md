@@ -40,7 +40,7 @@ You'll have to download the [Bonjour Print Services for Windows](http://support.
 
 - Legacy Mode (Raspberry Pi 3 or older):
   - To rotate the screen, you need to edit the `/boot/config.txt` file, and add `lcd_rotate=2`
-- Raspberry Pi 4:
+- Raspberry Pi 4 (option 1):
   - Make sure that no `dtoverlay` configuration is set. Especially not `dtoverlay=vc4-kms-v3d` or `dtoverlay=vc4-fkms-v3d`. This would use the OpenGL drivers and these do not allow display config via `config.txt`.
   - Increase GPU Memory to at least 128MB: `gpu_mem=128`
   - Rotate: 
@@ -79,7 +79,20 @@ You'll have to download the [Bonjour Print Services for Windows](http://support.
     # lcd_rotate=1
     ```
 
+- Raspberry Pi 4 (option 2) (tested os:2021-05-30 via rpi imager tool; test date 2022-08-21; only one hdmi is tesed):
+  - add some lines of code of this file and done
+  [https://github.com/guysoft/CustomPiOS/blob/devel/src/modules/gui/filesystem/home/pi/scripts/start_gui#L6](https://github.com/guysoft/CustomPiOS/blob/devel/src/modules/gui/filesystem/home/pi/scripts/start_gui#L6)
 
+  ```
+  # Rotate screen if needed, see 'xrandr -h' for options.
+  DISPLAY_ORIENTATION=normal
+  # optional are: normal left right inverted
+
+  if [[ "${DISPLAY_ORIENTATION}" != 'normal' ]];
+  then
+    xrandr --orientation ${DISPLAY_ORIENTATION}
+  fi
+  ```
 
 ### Can I hide the navigation bar on the top?
 
