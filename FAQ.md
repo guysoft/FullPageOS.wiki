@@ -8,8 +8,9 @@
     * [Why does FullPageOS not load the WLAN?](#why-does-fullapgeos-not-load-the-wlan)
     * [I can't reach my FullPageOS under fullpageos.local under Windows, why?](#i-cant-reach-my-fullpageos-under-fullpageoslocal-under-windows-why)
 
-  * **General**
+  * **Display**
     * [How to rotate the screen to a vertical position?](#how-to-rotate-the-screen-to-a-vertical-position)
+    * [My display works on a computer screen but not on another display](#my-display-works-on-a-computer-screen-but-not-on-another-display)
 
   * **UI**
     * [Can I hide the navigation bar on the top](#Can-I-hide-the-navigation-bar-on-the-top)
@@ -34,7 +35,7 @@ You'll have to download the [Bonjour Print Services for Windows](http://support.
 
 ----
 
-## General
+## Display
 
 ### How to rotate the screen to a vertical position?
 
@@ -93,6 +94,28 @@ You'll have to download the [Bonjour Print Services for Windows](http://support.
     xrandr --orientation ${DISPLAY_ORIENTATION}
   fi
   ```
+### My display works on a computer screen but not on another display
+
+Had this on the latest Pi4's I deployed.  Previous ones no problem at all but the latest went black as soon as it went to GUI.  You sometimes got a flash of the FullPageOS logo before it went black but not always.  I can't speak for the 3B but I got it sorted on my 4's.
+1. Do bootload update of Pi via Pi Imager > Misc Utility Images > Bootloader > SD Card Boot
+2. Install FullPageOS using Pi Imager and make sure to enable SSH in the options.  I'm using Nightly 2022-10-28 as I found that the more recent 22-11-01 offered in Pi Imager doesn't start X Windows - at least not when this issue occurs.  With 22022-10-28 it does, you just can't see it!  but you can VNC in and see that it's working.
+3. Boot Pi, wait for display to fail and then SSH in over the network
+4. switch to admin mode:
+      sudo su
+5. Edit config.txt  (nano /boot/config.txt) to uncomment/change these lines. Mode 82 is 1920x1080 so you may want to change that for your display.  You can look the modes up here:  https://www.raspberrypi.com/documentation/computers/config_txt.html#video-options 
+
+       hdmi_force_hotplug=1
+       hdmi_group=2
+       hdmi_mode=82
+       config_hdmi_boost=4
+6.  Update all packages using following commands:
+       sudo su
+       apt update
+       apt upgrade -y
+       shutdown now
+7. Cold boot it and it should work - well, if it were a Pi4 at least!
+Credit @Cenedd https://github.com/guysoft/FullPageOS/issues/455#issuecomment-1477518681
+
 
 ### Can I hide the navigation bar on the top?
 
