@@ -11,6 +11,7 @@
   * **Display**
     * [How to rotate the screen to a vertical position?](#how-to-rotate-the-screen-to-a-vertical-position)
     * [My display works on a computer screen but not on another display](#my-display-works-on-a-computer-screen-but-not-on-another-display)
+    * [Forcing a 4K display to show FHD (1920x1080) resolution](#FHD-on-4K-Display)
 
   * **UI**
     * [Can I hide the navigation bar on the top](#Can-I-hide-the-navigation-bar-on-the-top)
@@ -116,6 +117,46 @@ Had this on the latest Pi4's I deployed.  Previous ones no problem at all but th
 7. Cold boot it and it should work - well, if it were a Pi4 at least!
 Credit @Cenedd https://github.com/guysoft/FullPageOS/issues/455#issuecomment-1477518681
 
+
+### FHD on 4K Display
+
+1. SSH to the Raspberry Pi
+2. Change to the X11 configuration directory
+```
+cd /usr/share/X11/xorg.conf.d
+```
+3. Create a file called “monitors.conf” and open it for editing
+```
+sudo touch monitors.conf
+sudo nano monitors.conf
+```
+4. Configure a section for the primary HDMI output and save the file
+```
+Section "Monitor"
+  Identifier "HDMI-1"
+  Option "Primary" "false"
+EndSection
+```
+5. Create a file called “screen-resolution.conf” and open it for editing
+```
+sudo touch screen-resolution.conf
+sudo nano screen-resolution.conf
+```
+6. Configure the desired screen resolution for the HDMI monitor and save the file
+```
+Section "Screen"
+  Identifier "HDMI-1"
+  SubSection "Display"
+    Modes "1920x1080"
+  EndSubSection
+EndSection
+```
+7. Reboot the device
+```
+sudo shutdown -r now
+```
+
+## UI
 
 ### Can I hide the navigation bar on the top?
 
