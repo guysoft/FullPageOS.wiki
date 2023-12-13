@@ -1,7 +1,7 @@
 It is possible to configure the chromium browser using command line option.
 to edit the list of options just edit the file
 
-`/etc/chromium-browser/customizations/00-rpi-vars`
+`/etc/chromium.d/00-rpi-vars`
 
 using your favorite editor
 
