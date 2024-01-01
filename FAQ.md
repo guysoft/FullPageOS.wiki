@@ -163,3 +163,11 @@ sudo shutdown -r now
 Sure there are two ways. The UI has an option to unpin the navigation bar, which is pinned by default. Attached is a picture of the button.
 Also, if you are serving one page, you can disable FullPageDashboard, the default app entirely.
 ![Screenshot_20220315_122523](https://user-images.githubusercontent.com/325670/158358366-e6479c9e-68dc-43ba-8fef-820ec0eedd42.png)
+
+# Debug
+
+### How can I open a terminal in the GUI?
+You can run from tty (you enter tty1 by pressing ``ctrl+alt+F1`` )
+```bash
+DISPLAY=:0 xterm
+```
