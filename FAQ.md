@@ -171,3 +171,34 @@ You can run from tty (you enter tty1 by pressing ``ctrl+alt+F1`` )
 ```bash
 DISPLAY=:0 xterm
 ```
+
+
+# Release process
+
+### How does the release process of FullPageOS go?
+
+[Taken from a reply in this comment](https://github.com/guysoft/FullPageOS/issues/497#issuecomment-1880829615)
+The process today is that I (@guysoft) run a Jenkins build on my own selfhosted server that I maintain.
+That gets uploaded here (along with the build log):
+https://github.com/guysoft/FullPageOS#where-to-get-it
+
+When a good build is out I publish an issue, for example this one:
+https://github.com/guysoft/FullPageOS/issues/412#issuecomment-1774168145
+The next one would have the format:
+``FullPageOS 0.14.0 RC1 status``
+
+And also the image would get uploaded to rpi-imager using this script:
+https://github.com/guysoft/unofficialpi/blob/main/src/create_rpi-imager-distro.py
+
+Then you and others can test it.
+
+### What about using github actions?
+Regarding moving to github actions.
+I was looking at that route. The issue is that its harder to maintain on multiple images I maintain.
+
+There is already a github action workflow run here:
+https://github.com/guysoft/FullPageOS/actions/runs/7414322544
+This is the gitub action:
+https://github.com/guysoft/FullPageOS/blob/devel/.github/workflows/main.yml
+
+It might work if someone gives it more love and care than I have the time.
