@@ -168,6 +168,14 @@ Also, if you are serving one page, you can disable FullPageDashboard, the defaul
 
 Check out the project [keyboardTriggerServer](https://github.com/Linkek/keyboardTriggerServer) which is for FullPageOS by @Linkek
 
+----
+
+## Tracking
+
+### I want the pi to identify with a unique identifier against my server
+
+Take a look at the ``{serial}`` option [that was added here](https://github.com/guysoft/FullPageOS/pull/252).
+
 # Debug
 
 ### How can I open a terminal in the GUI?
