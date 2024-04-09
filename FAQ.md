@@ -156,6 +156,16 @@ EndSection
 sudo shutdown -r now
 ```
 
+
+### Screen black after hostname change
+Sven Culley edited this page Apr 9, 2024 · 1 revision
+
+After changing the hostname the screen stays black. To fix this the "SingletonLock" has to be removed, see [#508](https://github.com/guysoft/FullPageOS/issues/508)
+
+rm -rf /home/pi/.config/chromium/SingletonLock
+
+Reboot the Pi and Chrome starts again.
+
 ## UI
 
 ### Can I hide the navigation bar on the top?
