@@ -1,0 +1,3 @@
+If you have multiple devices running FullpageOS (e.g. kiosks, displays, dashboards etc.), you might need to monitor them remotely for issues from time to time.
+
+[RaspberryPi Monitor Dashboard](https://github.com/nekromoff/rpi-monitor-dashboard) can help with that. It allows monitoring unlimited number of devices. It is easy to install and requires just a simple Python script that runs on each FullpageOS device. You have a central dashboard for monitoring stats such as temperature, CPU load, free memory and it can even post a screenshot to the dashboard, so you have visual control.
