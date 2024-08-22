@@ -11,6 +11,7 @@ Assorted Guides
 
 * [Hide mouse cursor](https://github.com/guysoft/FullPageOS/wiki/Hide-mouse-cursor)
 * [Screen black after hostname change](https://github.com/guysoft/FullPageOS/wiki/Screen-black-after-hostname-change)
+* [Remote monitoring of FullpageOS devices](https://github.com/guysoft/FullPageOS/wiki/Monitoring-FullpageOS-devices)
 
 Contributing
 ------------
