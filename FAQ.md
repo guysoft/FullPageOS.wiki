@@ -23,7 +23,7 @@
 
 ### Why does FullPageOS not load the WLAN?
 
-All you have to do is edit ``fullpageos-network.txt`` in the boot folder of the SD card from your computer or laptop.
+All you have to do is edit ``wifi.nmconnection`` in the boot/firmware folder of the SD card from your computer or laptop.
 You can read about the full process in the [FullPageOS README](https://github.com/guysoft/FullPageOS#how-to-use-it)
 
 ### I can't reach my FullPageOS under fullpageos.local under Windows, why?
