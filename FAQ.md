@@ -7,7 +7,8 @@
 
     * [Why does FullPageOS not load the WLAN?](#why-does-fullapgeos-not-load-the-wlan)
     * [I can't reach my FullPageOS under fullpageos.local under Windows, why?](#i-cant-reach-my-fullpageos-under-fullpageoslocal-under-windows-why)
-    * [I want to skip the connectivity check on FullPageOS and just open the browser](#i-want-to-skip-the-connectivity-check-on-fullpageos and-just-open-the -browser)
+    * [I want to skip the connectivity check on FullPageOS and just open the browser](#i-want-to-skip-the-connectivity-check-on-fullpageos-and-just-open-the-browser)
+
 
   * **Display**
     * [How to rotate the screen to a vertical position?](#how-to-rotate-the-screen-to-a-vertical-position)
