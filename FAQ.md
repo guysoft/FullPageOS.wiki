@@ -7,6 +7,7 @@
 
     * [Why does FullPageOS not load the WLAN?](#why-does-fullapgeos-not-load-the-wlan)
     * [I can't reach my FullPageOS under fullpageos.local under Windows, why?](#i-cant-reach-my-fullpageos-under-fullpageoslocal-under-windows-why)
+    * I want to skip the connectivity check on FullPageOS and just open the browser](#i-want-to-skip-the-connectivity-check-on-fullpageos and-just-open-the -browser)
 
   * **Display**
     * [How to rotate the screen to a vertical position?](#how-to-rotate-the-screen-to-a-vertical-position)
@@ -34,6 +35,15 @@ You'll have to download the [Bonjour Print Services for Windows](http://support.
 
 > **Note:** This will only work if you home LAN is not set up to use ``.local`` as it's own LAN specific top level domain. This should usually not be the case, but if it is and you can't get your home LAN setup differently (e.g. by switching to ``.lan``) you'll need to access your FullPageOS instance by its IP address, sorry.
 
+
+### I want to skip the connectivity check on FullPageOS and just open the browser
+
+FullPageOS checked if the page set is accessible before opening it. You can disable this behavior by saving a file in the boot fodler ``check_for_httpd`` with the text ``disabled`` as so:
+
+```bash
+echo disabled > "/boot/firmware/check_for_httpd"
+
+```
 ----
 
 ## Display
