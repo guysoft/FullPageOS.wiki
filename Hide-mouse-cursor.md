@@ -14,11 +14,12 @@ where 0.01 is the time in seconds the cursor should be visible
 
 ## Hide mouse completely
 
-Edit this file `/usr/share/lightdm/lightdm.conf.d/*.conf`
-by adding
+Use the command:
+```
+sudo nano /etc/lightdm/lightdm.conf`
+```
+to edit the conf file, uncomment the line and add the "-nocursor" to the end of the line
 ```
 xserver-command=X -nocursor
 ```
-to the end of the file.
-
-Reboot and cursor should not appear.
+Reboot and cursor won't appear.
