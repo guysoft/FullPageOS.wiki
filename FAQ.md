@@ -18,6 +18,9 @@
   * **UI**
     * [Can I hide the navigation bar on the top](#Can-I-hide-the-navigation-bar-on-the-top)
 
+  * **Usage**
+      * [Can I set multiple urls in /boot/firmware/fullpagedashboard.txt ?](#can-i-set-multiple-urls-in-bootfirmwarefullpagedashboardtxt-)
+
 ----
 
 ## Network
@@ -188,6 +191,15 @@ Also, if you are serving one page, you can disable FullPageDashboard, the defaul
 ### I want a virtual keyboard
 
 Check out the project [keyboardTriggerServer](https://github.com/Linkek/keyboardTriggerServer) which is for FullPageOS by @Linkek
+
+----
+
+# Usage
+
+
+### Can I set multiple urls in /boot/firmware/fullpagedashboard.txt ?
+
+You can, but it will only work on the first boot
 
 ----
 
