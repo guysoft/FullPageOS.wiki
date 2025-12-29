@@ -10,6 +10,7 @@ here is a list of common flags:
 |--disk-cache-dir=/dev/null --disk-cache-size=1| disable cache completely|
 |--enable-features=OverlayScrollbar|hide fixed scrollbars|
 |--force-device-scale-factor=2|scale content, used for HiDPI displays (4k)|
+|--no-memcheck| disable the "low memory" warning on boot|
 
 
 # Using Firefox
