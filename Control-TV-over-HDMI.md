@@ -2,7 +2,7 @@ A Raspberry PI can automatically turn a TV that's connected over HDMI on and off
 More info: https://pimylifeup.com/raspberrypi-hdmi-cec/
 
 ## Configure HDMI output
-You might need to configure the Pi to always output HDMI so do this add these two lines to /boot/config.txt and reboot:
+You might need to configure the Pi to always output HDMI so do this add these two lines to /boot/firmware/config.txt and reboot:
 ```
 hdmi_force_hotplug=1
 hdmi_drive=2
