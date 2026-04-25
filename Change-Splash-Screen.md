@@ -1,0 +1,2 @@
+- For the bootloader replace: `/boot/firmware/splash.png`
+- For the startup script replace: `/opt/custompios/background.png`
